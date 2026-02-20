@@ -1,0 +1,7 @@
+{
+  "name": "AgriSmart - Gestion de Ferme Intelligente",
+  "description": "Plateforme moderne de gestion agricole : suivi des animaux, finances, stocks et santé.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
